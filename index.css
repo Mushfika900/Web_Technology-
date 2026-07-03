@@ -1,0 +1,12 @@
+span{
+    display: inline-block;
+    background-color: blueviolet;
+    background-size: 200px;
+    height: 40px;
+    width: 120px;
+}
+
+h1{
+    background-color: blue;
+    color: blueviolet;
+}
