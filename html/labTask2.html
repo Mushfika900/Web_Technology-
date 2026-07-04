@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>University Admission Form</title>
+</head>
+<body>
+    <h1>University Admission Form</h1>
+    <form> 
+       <fieldset>
+        <legend> <b>Personal Information </b></legend>
+        <label for="name">Name:</label>
+        <input type="text" placeholder="Enter your name" maxlength="40" required><br> <br>
+
+        <label for="name">Father's Name:</label>
+        <input type="text" placeholder="Enter your father's name" maxlength="40" required><br> <br>
+
+        <label for="name">Mother's Name:</label>
+        <input type="text" placeholder="Enter your mother's name" maxlength="40" required><br> <br>
+
+        <label for="email">Email:</label>
+        <input type="email" placeholder="Enter your email" maxlength="40" required><br> <br>
+
+        <label for="date of birth">Date of Birth:</label>
+        <input type="date" required><br> <br>
+        <label for="gender">Gender:</label><br>
+        <input type="radio" name="gender">Male <br>
+        <input type="radio"  name="gender">Female <br>
+        <input type="radio" name="gender">Others <br><br>
+        <label for="interest">Interests:</label> <br>
+        <input type="checkbox" name="interest">Programming <br>
+        <input type="checkbox" name="interest">Travelling <br>
+        <input type="checkbox" name="interest">Playing <br>
+
+ </fieldset> <br>
+
+    <fieldset>
+        <legend><b>Academic Information </b></legend><br>
+        <label for="ssc gpa">SSC GPA:</label>
+        <input type="text" name="ssc" required><br> <br>
+
+        <label for="ssc gpa">HSC GPA:</label>
+        <input type="text" name="hsc" required><br> <br>
+
+        <label>Preffered Department:</label>
+        <select>
+        <option value=" ">Select Department</option>
+          <option value="cse">CSE</option>
+            <option value="eee">EEE</option>
+              <option value="coe">COE</option>
+                <option value="bba">BBA</option>
+     </select>
+     <br><br>
+
+     <label>Upload Documents:</label> <br> 
+     <input type="file" required>
+     </fieldset>
+     <br>
+
+     <button>Submit</button>
+     <button>Reset</button>
+
+
+    </form>
+
+</body>
+</html>
